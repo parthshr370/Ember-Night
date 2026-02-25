@@ -1,0 +1,8 @@
+{
+  "name": "Ember Night",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "author": "parthshr370",
+  "authorUrl": "https://github.com/parthshr370",
+  "description": "Near-black charcoal theme with burnt orange (#EC5B2B) accents. Based on Tokyo Night's architecture with an ember palette -- pitch dark backgrounds, warm orange headings and links, blue/cyan/yellow secondaries. Full style-settings support."
+}
